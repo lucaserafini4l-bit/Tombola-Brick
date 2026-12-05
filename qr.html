@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tombola del Trece – QR da stampare</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .poster { max-width: 720px; margin: 20px auto; text-align: center; padding: 24px; }
+  .poster h1 { margin: 0; font-size: clamp(34px, 8vw, 64px); text-transform: uppercase; line-height: 1;
+    background: linear-gradient(90deg, var(--gold), var(--pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .poster h2 { margin: 6px 0 18px; letter-spacing: 4px; color: var(--muted); font-size: 16px; }
+  .poster .qrbox { width: min(420px, 90%); padding: 16px; }
+  .poster .scan { font-size: clamp(22px, 5vw, 34px); font-weight: 900; margin: 18px 0 6px; }
+  .poster .url { word-break: break-all; font-size: 14px; color: var(--muted); }
+  @media print { .poster h1, .poster h2, .poster .scan, .poster .url { color: #000 !important; -webkit-text-fill-color: #000 !important; background: none !important; }
+    @page { size: A4 portrait; margin: 12mm; } }
+</style>
+</head>
+<body>
+<div class="toolbar noprint">
+  <button class="btn small" onclick="window.print()" style="padding:8px 14px">Stampa / Salva PDF</button>
+  <label class="small muted">Stanza <input id="room" size="10" style="text-transform:uppercase"></label>
+  <a class="small" href="host.html">← banco</a>
+</div>
+<div class="poster">
+  <h1>Tombola del Trece</h1>
+  <h2>30 ANNI • 90 FIGURE</h2>
+  <div class="qrbox" id="qr"></div>
+  <div class="scan">📱 Inquadra e gioca!</div>
+  <div class="url" id="url"></div>
+</div>
+<script src="js/qrcode.js"></script>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var A = window.App, room = A.getRoom();
+  function draw() {
+    var url = A.baseUrl() + 'index.html?room=' + room;
+    document.getElementById('url').textContent = url;
+    var qr = qrcode(0, 'M'); qr.addData(url); qr.make();
+    document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
+    document.getElementById('room').value = room;
+  }
+  document.getElementById('room').addEventListener('change', function () {
+    var r = A.cleanRoom(this.value); if (r) { room = r; A.setRoom(r); draw(); }
+  });
+  draw();
+})();
+</script>
+</body>
+</html>

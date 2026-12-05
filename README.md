@@ -22,6 +22,7 @@ Sito statico: funziona su GitHub Pages, senza server e senza account.
 | `host.html` | Banco: estrazione, QR, verifica premi, nuova partita |
 | `tabellone.html` | Tabellone da proiettore (segue la stanza in tempo reale) |
 | `schede.html` | Le 30 schede stampabili |
+| `qr.html` | Manifesto con il QR code da stampare/proiettare |
 
 ## Tempo reale senza server
 
