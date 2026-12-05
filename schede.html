@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tombola del Trece – Schede stampabili</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="toolbar">
+  <b>🖨️ Schede stampabili (30)</b>
+  <button class="btn small" onclick="window.print()" style="padding:8px 14px">Stampa / Salva PDF</button>
+  <a class="small" href="index.html">← gioca dal telefono</a>
+  <span class="muted small">Stampa in A4 orizzontale: 2 schede per foglio. Le stesse schede si possono scegliere dal telefono (⚙️ → "scegli una delle 30 schede").</span>
+</div>
+<div class="wrap" style="max-width:1100px" id="sheets"></div>
+<script src="js/tombola.js"></script>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var A = window.App, T = window.Tombola;
+  Promise.all([A.loadNames(), A.loadCards()]).then(function (r) {
+    var cards = r[1], only = parseInt(A.qs.get('n'), 10);
+    var host = document.getElementById('sheets');
+    cards.forEach(function (c) {
+      if (only && c.id !== only) return;
+      var s = document.createElement('div'); s.className = 'sheet';
+      s.innerHTML = '<h4><span>Tombola del Trece – 30 anni</span><span>Scheda n° ' + c.id + '</span></h4>';
+      var g = document.createElement('div'); g.className = 'grid9';
+      c.grid.forEach(function (row) {
+        row.forEach(function (n) {
+          if (!n) { var e = document.createElement('div'); e.className = 'empty'; g.appendChild(e); }
+          else g.appendChild(A.tile(n, { eager: true }));
+        });
+      });
+      s.appendChild(g); host.appendChild(s);
+    });
+  });
+})();
+</script>
+</body>
+</html>

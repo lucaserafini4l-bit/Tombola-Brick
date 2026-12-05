@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+tmp/
+.env
+.env.*
+!.env.example
+tools/refs/
+tools/.cache/

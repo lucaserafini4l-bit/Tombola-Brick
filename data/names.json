@@ -1,0 +1,722 @@
+[
+ {
+  "n": 1,
+  "name": "Bricchione",
+  "emoji": "🌈",
+  "ref": 1,
+  "file": "images/01.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a dazzling rainbow-sequin jacket, a pink feather boa, glitter on his cheeks and huge star-shaped sunglasses, striking a fabulous pose at a joyful pride parade with confetti and rainbow flags everywhere. Celebratory and glamorous. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 2,
+  "name": "Bricks",
+  "emoji": "🧱",
+  "ref": 1,
+  "file": "images/02.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a builder in a yellow hard hat standing between towering stacks of red toy-style building bricks, proudly holding one giant brick above his head like a trophy. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 3,
+  "name": "Bricofer",
+  "emoji": "🔧",
+  "ref": 2,
+  "file": "images/03.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a DIY hardware-store clerk in an orange work vest with a tool belt, standing in a store aisle full of drills, paint cans and ladders, giving a confident thumbs up. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 4,
+  "name": "O'Track",
+  "emoji": "🎤",
+  "ref": 3,
+  "file": "images/04.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a swaggering trap-music artist in a shiny tracksuit with heavy gold chains and sunglasses, rapping into a studio microphone, neon lights and a mixing console behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 5,
+  "name": "Trece",
+  "emoji": "1️⃣3️⃣",
+  "ref": 1,
+  "file": "images/05.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is the star of a party surrounded by enormous golden balloons shaped like the number thirteen, wearing a sparkling party hat, confetti raining down, lucky black cat nearby. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 6,
+  "name": "Rugo re del Sugo",
+  "emoji": "🍝",
+  "ref": 2,
+  "file": "images/06.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a king in a golden crown and a red royal cape, wearing a chef apron, stirring a gigantic pot of bubbling tomato sauce with a wooden spoon, pasta and basil flying around, sauce splattered on his face. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 7,
+  "name": "Rosaricci",
+  "emoji": "📿",
+  "ref": 2,
+  "file": "images/07.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a huge voluminous curly wig and a giant oversized rosary necklace, hands joined in comical prayer, in a candle-lit chapel with a heavenly beam of light on him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 8,
+  "name": "Christian Marinelli",
+  "emoji": "⚓",
+  "ref": 1,
+  "file": "images/08.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a classic navy sailor in a white sailor uniform and cap, gripping a big wooden ship's wheel on the deck of a ship in a stormy sea with seagulls. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 9,
+  "name": "Cartongesso",
+  "emoji": "🏗️",
+  "ref": 4,
+  "file": "images/09.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a drywall installer covered head to toe in white plaster dust, carrying a huge plasterboard sheet in a half-finished apartment with metal studs, looking dusty and proud. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 10,
+  "name": "O'Crack",
+  "emoji": "⚽",
+  "ref": 1,
+  "file": "images/10.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is an over-hyped football superstar in a sky-blue jersey and golden boots, arms wide in celebration after scoring in a packed stadium with flash photography and a golden trophy. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 11,
+  "name": "Fanale",
+  "emoji": "💡",
+  "ref": 3,
+  "file": "images/11.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He holds two glowing round car headlights in front of his eyes on a dark country road at night, dazzled by the beams, dramatic lens flares and fog. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 12,
+  "name": "Il Gufo",
+  "emoji": "🦉",
+  "ref": 2,
+  "file": "images/12.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears huge round owl-style glasses and a feathered brown cloak, perched like a wise owl on a mossy tree branch at night under a giant full moon, with real owls beside him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 13,
+  "name": "Brotini Audi",
+  "emoji": "🚘",
+  "ref": 7,
+  "file": "images/13.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a slick luxury car salesman in a shiny suit and sunglasses leaning on a sleek silver sports sedan in a glass showroom, flashing a salesman smile and thumbs up. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 14,
+  "name": "El Fiol de Raul",
+  "emoji": "🍼",
+  "ref": 3,
+  "file": "images/14.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a grown man dressed as a giant baby in an oversized cute onesie with a bib, holding a baby bottle and a toy, sitting in a huge stroller, doing a spoiled pout. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 15,
+  "name": "Tachipirina",
+  "emoji": "💊",
+  "ref": 3,
+  "file": "images/15.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He looks feverish with flushed cheeks, a thermometer in his mouth, an ice pack on his head and a blanket over his shoulders, surrounded by giant white pills and tissue boxes. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 16,
+  "name": "Transpallet",
+  "emoji": "📦",
+  "ref": 1,
+  "file": "images/16.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He drives a hand pallet jack loaded with a tall stack of cardboard boxes in a huge warehouse, wearing a hi-vis vest and gloves, leaning forward with great effort. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 17,
+  "name": "Swiffer",
+  "emoji": "🧹",
+  "ref": 2,
+  "file": "images/17.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a cleaning hero in yellow rubber gloves and a frilly apron holding a long dust mop like a sword, the floor sparkling spotless behind him, dust bunnies fleeing. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 18,
+  "name": "Mondrugo",
+  "emoji": "🎨",
+  "ref": 3,
+  "file": "images/18.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: His face and clothes are painted in bold red, yellow and blue blocks separated by thick black grid lines in the style of abstract modern art, standing in a minimalist white gallery. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 19,
+  "name": "Grotte di Frasassi",
+  "emoji": "🕳️",
+  "ref": 1,
+  "file": "images/19.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a spelunker in a helmet with a headlamp, exploring a giant illuminated underground cave full of huge stalactites and stalagmites, awestruck. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 20,
+  "name": "Brickolage",
+  "emoji": "🔨",
+  "ref": 4,
+  "file": "images/20.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a handyman covered in sawdust with a tool belt, a hammer in one hand and a power drill in the other, in a cluttered workshop with planks and paint everywhere, chaotic but smiling. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 21,
+  "name": "Rugo Elkan",
+  "emoji": "🏢",
+  "ref": 7,
+  "file": "images/21.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a wealthy corporate tycoon in an immaculate navy suit sitting at the head of a luxurious glass boardroom table with a city skyline behind him and a red sports-car model on the table. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 22,
+  "name": "Rugoredo",
+  "emoji": "🦌",
+  "ref": 3,
+  "file": "images/22.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears reindeer antlers and a glowing red clown nose, in a snowy Christmas forest with twinkling lights and a sleigh, looking festive and slightly ridiculous. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 23,
+  "name": "Verstappen",
+  "emoji": "🏎️",
+  "ref": 1,
+  "file": "images/23.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He stands on a motorsport podium in an orange racing suit with a helmet under his arm, spraying champagne with orange confetti and a cheering crowd behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 24,
+  "name": "Leclerc",
+  "emoji": "🔴",
+  "ref": 1,
+  "file": "images/24.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a racing driver in a red race suit and helmet waving to a huge crowd of fans with red flags at a famous Italian circuit, a red racing car behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 25,
+  "name": "Mas Muscolo",
+  "emoji": "💪",
+  "ref": 4,
+  "file": "images/25.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a cartoonishly muscular cleaning mascot with huge exaggerated biceps in a tight white tank top, holding a spray bottle and flexing in a sparkling bathroom with bubbles. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 26,
+  "name": "Obey",
+  "emoji": "🐕",
+  "ref": 1,
+  "file": "images/26.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is rendered as a bold street-art stencil poster in red, black and cream halftone style, pointing straight at the viewer commandingly, pasted on a graffiti brick wall. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 27,
+  "name": "Pips",
+  "emoji": "🎲",
+  "ref": 7,
+  "file": "images/27.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a tuxedo covered in white dice dots, surrounded by giant falling dice and floating dice pips, holding a pair of dice, glamorous casino lights. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 28,
+  "name": "Giro Veloce",
+  "emoji": "⏱️",
+  "ref": 1,
+  "file": "images/28.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a kart racer with a racing helmet leaning into a corner at high speed, motion blur, a purple stopwatch glowing in his hand and a checkered flag waving. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 29,
+  "name": "Pepe Noir",
+  "emoji": "🕵️",
+  "ref": 2,
+  "file": "images/29.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a film-noir detective in a trench coat and fedora in a rainy dark alley, holding a giant black pepper grinder, black-and-white scene with a single red pepper in vivid color. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 30,
+  "name": "Gabriel Omar Batistuta",
+  "emoji": "⚡",
+  "ref": 1,
+  "file": "images/30.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a 90s striker with long flowing hair in a sky-blue and white striped football shirt, making a machine-gun celebration with his hands, lightning in the stadium behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 31,
+  "name": "L'Uomo della Notte (Maurizio Biagiotti)",
+  "emoji": "🌙",
+  "ref": 1,
+  "file": "images/31.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a stern nightclub bouncer in a black suit and sunglasses at night, arms crossed in front of a velvet rope and a glowing neon-lit entrance, holding a flashlight. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 32,
+  "name": "Gareth Bale",
+  "emoji": "❤️",
+  "ref": 3,
+  "file": "images/32.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a red football kit, hair tied in a man-bun, forming a heart with his hands in celebration, a red dragon flag waving behind him in a stadium. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 33,
+  "name": "O'Blitz",
+  "emoji": "🌩️",
+  "ref": 3,
+  "file": "images/33.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is lit by countless camera flashes and lightning bolts, hair standing straight up, electric sparks around his body, wide-eyed and electrified. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 34,
+  "name": "Christian Sparanelli",
+  "emoji": "🎆",
+  "ref": 1,
+  "file": "images/34.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a pyrotechnician in safety goggles and ear protection launching spectacular fireworks into a night sky, colorful explosions reflected in his face. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 35,
+  "name": "Il Fulcro",
+  "emoji": "⚖️",
+  "ref": 2,
+  "file": "images/35.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is dressed as an ancient Greek scholar in a toga, balancing the whole Earth on a long wooden lever over a tiny pivot, dramatic classical painting vibe. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 36,
+  "name": "Fulckrug",
+  "emoji": "🏋️",
+  "ref": 4,
+  "file": "images/36.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a circus strongman in a leopard-print singlet and curly mustache lifting a giant barbell, balanced on a seesaw with a single tiny triangle fulcrum under it. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 37,
+  "name": "Il Trentenne",
+  "emoji": "🎂",
+  "ref": 2,
+  "file": "images/37.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is comically aged: powdered gray hair, a wooden cane, a party hat, a cake with thirty candles in front of him and tired, dramatic eyes, back pain pose, balloons around. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 38,
+  "name": "Tribunale",
+  "emoji": "⚖️",
+  "ref": 1,
+  "file": "images/38.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a stern judge in a black robe and a white powdered wig banging a wooden gavel in a grand courtroom, the jury shocked behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 39,
+  "name": "Brick Fraidei",
+  "emoji": "🎃",
+  "ref": 1,
+  "file": "images/39.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a white hockey goalie mask pushed up on his forehead and a flannel shirt, holding a rubber chicken like a weapon, foggy lakeside summer camp at night, spooky but funny. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 40,
+  "name": "Art Attack",
+  "emoji": "✂️",
+  "ref": 4,
+  "file": "images/40.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a cheerful kids-TV craft host covered in paint, glue and glitter, holding scissors and a huge cardboard creation, a messy colorful craft studio around him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 41,
+  "name": "L'Uomo della Notte dentro Casa",
+  "emoji": "🥛",
+  "ref": 3,
+  "file": "images/41.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is caught at 2 a.m. in pajamas, lit only by the open fridge light, holding a whole mozzarella ball in his hands, mid-bite and guilty in a dark kitchen. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 42,
+  "name": "Phinit Morris",
+  "emoji": "🎩",
+  "ref": 7,
+  "file": "images/42.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a 1920s Wall Street tycoon with a top hat, monocle and a fur-collar coat, surrounded by stacks of cash and a ticker tape machine, art deco style. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 43,
+  "name": "La Merda",
+  "emoji": "💩",
+  "ref": 3,
+  "file": "images/43.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a funny full-body brown swirled mascot costume with a smiley cartoon face, cartoon flies around him, in a grassy park, comically proud. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 44,
+  "name": "Bricoletti",
+  "emoji": "🍪",
+  "ref": 7,
+  "file": "images/44.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a baker in a tall chef hat with flour on his face, presenting a tray of tiny brick-shaped cookies and little cakes in a warm Italian pastry shop. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 45,
+  "name": "Trecentoquattro",
+  "emoji": "🚗",
+  "ref": 7,
+  "file": "images/45.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a 1970s guy with bell-bottoms, a big collar shirt and aviator glasses, leaning on a vintage small family sedan with a sunset and retro film grain. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 46,
+  "name": "Rugoloide",
+  "emoji": "🤖",
+  "ref": 3,
+  "file": "images/46.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a retro humanoid robot with chrome-silver painted skin, antennae, bolts on his neck, glowing eyes and mechanical joints, standing in a sci-fi robot factory. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 47,
+  "name": "Brugo",
+  "emoji": "🐛",
+  "ref": 4,
+  "file": "images/47.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a fuzzy green caterpillar costume with many little legs and antennae, munching on a huge leaf in a sunny garden, macro-style droplets. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 48,
+  "name": "Gerry d'Angelo",
+  "emoji": "😇",
+  "ref": 1,
+  "file": "images/48.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He has a glowing halo and small white angel wings with a mischievous wink, proudly standing next to a pastel-pink vintage folding bicycle at golden hour in a quiet street. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 49,
+  "name": "Dyson",
+  "emoji": "🌀",
+  "ref": 3,
+  "file": "images/49.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He holds a sleek futuristic cordless vacuum cleaner like a lightsaber, hair blown backward by the suction, a futuristic white lab with purple lights behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 50,
+  "name": "Made of Money",
+  "emoji": "💸",
+  "ref": 7,
+  "file": "images/50.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a suit made entirely of banknotes with golden chains and a big cigar-free grin, throwing handfuls of cash into the air in front of a mansion pool. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 51,
+  "name": "Brickoin",
+  "emoji": "🪙",
+  "ref": 1,
+  "file": "images/51.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He holds a gigantic shiny golden coin engraved with a brick pattern, a rocket flying to the moon behind him and glowing neon charts, crypto-bro energy. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 52,
+  "name": "Rugotrill",
+  "emoji": "🎢",
+  "ref": 1,
+  "file": "images/52.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He sits in the front seat of a roller coaster at the highest drop, hands up, screaming with joy, hair blown back, blue sky and tracks everywhere. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 53,
+  "name": "Brick della Malesia",
+  "emoji": "🌴",
+  "ref": 2,
+  "file": "images/53.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a colorful batik shirt holding a spiky durian fruit, with a futuristic twin-tower skyline and tropical palm trees behind him, humid golden light. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 54,
+  "name": "Amaro del Brick",
+  "emoji": "🍷",
+  "ref": 7,
+  "file": "images/54.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a distinguished gentleman in a velvet smoking jacket holding a bottle of dark herbal liqueur and a tiny glass, vintage Italian advertising illustration style with herbs and orange peel. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 55,
+  "name": "Freebrick",
+  "emoji": "💥",
+  "ref": 1,
+  "file": "images/55.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He bursts triumphantly through a red brick wall in an explosion of flying bricks and dust, broken chains on his wrists, arms wide, shouting with freedom. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 56,
+  "name": "Q8",
+  "emoji": "⛽",
+  "ref": 1,
+  "file": "images/56.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a gas-station attendant in blue and yellow overalls holding a fuel nozzle, a retro gas station and glowing pumps at dusk behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 57,
+  "name": "Pabrick",
+  "emoji": "🖼️",
+  "ref": 2,
+  "file": "images/57.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a painter in a black beret and a striped sailor shirt, holding a palette, sitting in front of a cubist portrait, his own face partially cubist in style. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 58,
+  "name": "Il Ragno",
+  "emoji": "🕷️",
+  "ref": 3,
+  "file": "images/58.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He hangs upside-down in a huge dewy spider web in a garden at dawn, with eight limbs in a spider costume, macro photography lighting. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 59,
+  "name": "Brick Lesnar",
+  "emoji": "🥊",
+  "ref": 4,
+  "file": "images/59.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a huge wrestler in a black wrestling singlet and championship belt inside a ring, exaggerated powerful muscles, intense stare, roaring crowd and stage lights. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 60,
+  "name": "Cangrugo",
+  "emoji": "🦘",
+  "ref": 4,
+  "file": "images/60.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears kangaroo ears and a pouch on his belly with a small toy joey inside, red boxing gloves, jumping high in the Australian outback at sunset. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 61,
+  "name": "Trapezzo",
+  "emoji": "🏋️",
+  "ref": 4,
+  "file": "images/61.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a gym bodybuilder with absurdly huge mountain-shaped trapezius muscles reaching up to his ears, holding a protein shaker, tight t-shirt, dramatic gym lighting. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 62,
+  "name": "Rugolandia",
+  "emoji": "🎡",
+  "ref": 7,
+  "file": "images/62.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is the mascot-mayor of a fantasy theme park in a colorful tailcoat and top hat, welcoming with open arms, a fairy-tale castle, Ferris wheel and balloons behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 63,
+  "name": "Spiderbrick",
+  "emoji": "🧱",
+  "ref": 1,
+  "file": "images/63.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He clings to a red brick wall in a generic red-and-blue web-patterned superhero suit, mask pulled up to show his face, city skyline at night behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 64,
+  "name": "Mr INPS",
+  "emoji": "🗂️",
+  "ref": 3,
+  "file": "images/64.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a stern bureaucrat in thick glasses and a gray cardigan behind a desk piled high with papers, a big rubber stamp raised, a long line of tired people behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 65,
+  "name": "Il King dei Dadi",
+  "emoji": "👑",
+  "ref": 7,
+  "file": "images/65.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a casino king in a golden crown and a royal cape sitting on a throne made of giant dice, holding a dice scepter, red chips flying like confetti. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 66,
+  "name": "Tresh",
+  "emoji": "🤘",
+  "ref": 1,
+  "file": "images/66.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a thrash metal fan with a long headbanging wig, a studded leather vest and denim jacket, making the horns sign on a smoky stage with red and green lights. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 67,
+  "name": "Il Billy",
+  "emoji": "📚",
+  "ref": 3,
+  "file": "images/67.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is surrounded by a flat-pack bookcase's wooden panels, screws and a tiny hex key, confused face holding an instruction sheet, half-assembled shelf collapsing behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 68,
+  "name": "Il Manipolatore",
+  "emoji": "🎭",
+  "ref": 2,
+  "file": "images/68.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a dark puppet master with long strings in his fingers controlling tiny marionette people below him on a dramatic theater stage, sinister grin. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 69,
+  "name": "Otranto",
+  "emoji": "🏖️",
+  "ref": 2,
+  "file": "images/69.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a white linen shirt and a straw hat, an Apulian whitewashed seaside town and turquoise crystal clear water behind him, holding a pastry and an espresso. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 70,
+  "name": "Hormuz",
+  "emoji": "🛢️",
+  "ref": 1,
+  "file": "images/70.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is an oil-tanker captain in a white uniform and captain cap with binoculars on a ship's bridge, a huge tanker convoy on a golden-orange sea at sunset. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 71,
+  "name": "Tridente",
+  "emoji": "🔱",
+  "ref": 2,
+  "file": "images/71.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a sea god with a sparkling golden crown and a long gold trident rising from crashing waves, dramatic storm clouds and sea creatures around him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 72,
+  "name": "Batman",
+  "emoji": "🦇",
+  "ref": 1,
+  "file": "images/72.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a generic dark bat-themed caped costume with a cowl pushed back to show his face, standing on a gothic rooftop at night with a giant glowing bat-shaped searchlight in the clouds. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 73,
+  "name": "Il Cavaliere Oscuro",
+  "emoji": "🛡️",
+  "ref": 2,
+  "file": "images/73.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a medieval black knight in dark engraved plate armor with the visor open, on a black horse at a stormy castle gate, lightning and ravens. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 74,
+  "name": "El Cannador",
+  "emoji": "🎪",
+  "ref": 1,
+  "file": "images/74.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a human cannonball in a vintage helmet and goggles shot out of a huge circus cannon mid-air, a big top tent and crowd looking up, smoke trail. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 75,
+  "name": "L'Intubbile",
+  "emoji": "🛡️",
+  "ref": 7,
+  "file": "images/75.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a 1930s gentleman in a pinstripe suit and fedora calmly walking through chaos, protected by a golden glowing bubble shield while confetti and papers explode around him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 76,
+  "name": "Lombricks",
+  "emoji": "🪱",
+  "ref": 4,
+  "file": "images/76.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a pink segmented earthworm costume emerging from soil in a garden, holding a tiny red brick, shot from low angle with garden dew. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 77,
+  "name": "Il Pavone",
+  "emoji": "🦚",
+  "ref": 7,
+  "file": "images/77.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a proud strutting dandy with a huge iridescent peacock-feather tail fan behind him, a glittering blue-green suit and a chest-out pose in a royal garden. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 78,
+  "name": "Il Personal",
+  "emoji": "🏃",
+  "ref": 4,
+  "file": "images/78.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a personal trainer in a tight tank top with a whistle and a stopwatch, coaching with a loud shouting face in a modern gym with dumbbells and mirrors. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 79,
+  "name": "Rugopatico",
+  "emoji": "🛋️",
+  "ref": 3,
+  "file": "images/79.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is an empathetic therapist in a cozy cardigan with a tissue box and a notepad, warm glowing hearts floating around him, an armchair and a cozy couch in a calm office. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 80,
+  "name": "Rugolier",
+  "emoji": "🤺",
+  "ref": 2,
+  "file": "images/80.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a swashbuckling musketeer with a big feathered hat, a lace collar and a thin sword, mid duel on a cobblestone street with torches at night. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 81,
+  "name": "Ibiza Final Boss",
+  "emoji": "🎧",
+  "ref": 1,
+  "file": "images/81.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a DJ on stage in a white linen shirt and huge sunglasses, giant neon crown, lasers and smoke, thousands of people with glowing sticks, epic final-boss poster energy. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 82,
+  "name": "Nomade",
+  "emoji": "🐪",
+  "ref": 1,
+  "file": "images/82.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a desert nomad wearing a turban and a flowing robe leading a camel across golden dunes at sunset, a backpack on his shoulder, wind blowing. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 83,
+  "name": "Cooling Bricks",
+  "emoji": "🧊",
+  "ref": 3,
+  "file": "images/83.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He lounges in sunglasses inside an igloo built from red ice bricks, holding a desk fan and a cold drink, frost on his beard, a heat wave outside. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 84,
+  "name": "B&B (Botte e Bicchieri)",
+  "emoji": "🍻",
+  "ref": 7,
+  "file": "images/84.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a jolly tavern host hugging a small oak barrel while carrying a huge stack of glass tankards and glasses, wooden tavern, warm light. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 85,
+  "name": "Chi l'ha Visto",
+  "emoji": "🔍",
+  "ref": 1,
+  "file": "images/85.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He awkwardly hides behind a potted plant and a bush trying to camouflage himself while a TV crew with cameras and a magnifying glass search the area. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 86,
+  "name": "Diabolik",
+  "emoji": "🖤",
+  "ref": 1,
+  "file": "images/86.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He wears a sleek black bodysuit and a black mask pulled up on his forehead, standing on a night rooftop with a sports car below and a full moon, comic-book thriller mood. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 87,
+  "name": "Rogo",
+  "emoji": "🔥",
+  "ref": 1,
+  "file": "images/87.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He stands in front of a huge crackling bonfire at a beach, roasting a sausage on a stick, sparks flying into the night sky, warm orange glow on his face. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 88,
+  "name": "Christian Grey",
+  "emoji": "👔",
+  "ref": 1,
+  "file": "images/88.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a sleek billionaire in an elegant grey three-piece suit and a grey tie, standing in a luxurious high-rise office with city lights at night, a helicopter outside. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 89,
+  "name": "Tatanka",
+  "emoji": "🦬",
+  "ref": 4,
+  "file": "images/89.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a rugged outdoorsman in a fur-collar jacket flexing in front of a huge charging bison on a prairie at sunrise, dust and dramatic light. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ },
+ {
+  "n": 90,
+  "name": "Rugo Paz",
+  "emoji": "☮️",
+  "ref": 2,
+  "file": "images/90.jpg",
+  "prompt": "Funny, vivid, photorealistic party-game portrait, square composition. The subject is the man from the reference photos: keep his face, beard, eyes and hairstyle clearly recognizable. Scene: He is a 1960s hippie with a flower crown and a tie-dye shirt making a peace sign, white doves flying and daisies everywhere, a colorful flower-power van behind him. Humorous meme-like energy, saturated colors, subject centered and filling the frame, sharp focus. Absolutely no text, no letters, no captions, no watermark, no brand logos."
+ }
+]

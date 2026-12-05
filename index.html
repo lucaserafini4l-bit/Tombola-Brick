@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a0f5c">
+<title>Tombola del Trece – La tua scheda</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="logo">Tombola del Trece<small>30 ANNI • LA TUA SCHEDA</small></div>
+    <div class="status"><span class="dot" id="dot"></span><span id="stxt">connessione…</span></div>
+  </div>
+
+  <div class="panel" id="lastPanel">
+    <div class="last">
+      <div id="lastTile" style="width:110px"></div>
+      <div class="info">
+        <div class="muted small" id="lastLabel">In attesa del banco…</div>
+        <div class="big" id="lastNum">–</div>
+        <div class="name" id="lastName"></div>
+      </div>
+    </div>
+    <div class="hist" id="hist"></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="card">🎟️ Scheda</button>
+    <button class="tab" data-tab="board">🧩 Tabellone</button>
+    <button class="tab" data-tab="drawn">🔢 Estratti</button>
+  </div>
+
+  <section id="tab-card">
+    <div class="panel">
+      <div class="cardhead">
+        <b id="cardTitle">Scheda</b>
+        <button class="btn alt small" id="btnMenu" style="padding:7px 12px">⚙️ Scheda / Nome</button>
+      </div>
+      <div class="card" id="card"></div>
+      <div class="prizes" id="prizes"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn pink grow big" id="btnClaim" disabled>Hai fatto qualcosa? Aspetta…</button>
+      </div>
+      <p class="muted small" style="margin:8px 0 0">Tocca una figura per segnarla. Le figure già uscite si illuminano in oro da sole. Quando il pulsante si accende, chiama il premio: il banco lo verifica!</p>
+    </div>
+  </section>
+
+  <section id="tab-board" hidden>
+    <div class="panel"><h3>Tabellone – i numeri usciti sono illuminati</h3><div class="board" id="board"></div></div>
+  </section>
+
+  <section id="tab-drawn" hidden>
+    <div class="panel"><h3>Estratti (dall'ultimo)</h3><div class="board" id="drawnList"></div><p class="muted small" id="noDrawn">Ancora nessun numero estratto.</p></div>
+  </section>
+</div>
+
+<div class="overlay" id="menu">
+  <div class="modal">
+    <h3 style="margin:0 0 10px">La tua scheda</h3>
+    <div class="row" style="margin-bottom:10px">
+      <label class="small muted grow">Il tuo nome (per chiamare i premi)<br><input id="nick" maxlength="20" placeholder="es. Marco" style="width:100%"></label>
+    </div>
+    <div class="row" style="margin-bottom:10px">
+      <button class="btn alt grow" id="btnNew">🎲 Nuova scheda casuale</button>
+    </div>
+    <div class="row" style="margin-bottom:12px">
+      <label class="small muted grow">Oppure scegli una delle 30 schede stampate<br>
+        <select id="printed" style="width:100%"></select></label>
+    </div>
+    <div class="row"><button class="btn grow" id="btnClose">Fatto</button></div>
+    <p class="muted small" id="roomInfo"></p>
+  </div>
+</div>
+
+<script src="js/tombola.js"></script>
+<script src="js/common.js"></script>
+<script src="js/player.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tombola del Trece – Tabellone</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="proj">
+<div class="projwrap">
+  <div class="board ten" id="board"></div>
+  <div class="projside">
+    <div class="top" style="padding:0">
+      <div class="logo">Tombola<br>del Trece<small>30 ANNI</small></div>
+      <div class="status"><span class="dot" id="dot"></span><span id="stxt">…</span></div>
+    </div>
+    <div class="panel">
+      <div class="muted small" id="count">In attesa del banco…</div>
+      <div id="lastTile" style="width:100%;margin:8px 0"></div>
+      <div style="font-size:64px;font-weight:900;color:var(--gold);line-height:1" id="lastNum">–</div>
+      <div style="font-size:24px;font-weight:900" id="lastName"></div>
+    </div>
+    <div class="panel grow" style="overflow:hidden"><h3>Ultimi usciti</h3><div class="hist" id="hist" style="flex-wrap:wrap;overflow:hidden"></div></div>
+    <div class="muted small noprint">Suggerimento: apri il banco su <a href="host.html" id="lnkHost">host.html</a> e proietta questa pagina a schermo intero (F11).</div>
+  </div>
+</div>
+<script src="js/tombola.js"></script>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var A = window.App, $ = A.$, room = A.getRoom(), state = new A.GameState();
+  $('#lnkHost').href = 'host.html?room=' + room;
+  function render() {
+    var d = state.draws, n = d[d.length - 1], set = state.set();
+    $('#count').textContent = d.length ? 'Estratti ' + d.length + ' / 90' : 'In attesa del banco…';
+    $('#lastNum').textContent = n || '–';
+    $('#lastName').textContent = n && A.item(n) ? A.item(n).name : '';
+    var h = $('#lastTile'); h.innerHTML = '';
+    if (n) { var t = A.tile(n, { eager: true }); t.classList.add('drawn', 'flash'); h.appendChild(t); }
+    A.$all('#board .tile').forEach(function (t) { var on = set.has(+t.dataset.n); t.classList.toggle('drawn', on); t.classList.toggle('dim', !on && d.length > 0); });
+    var hist = $('#hist'); hist.innerHTML = '';
+    d.slice().reverse().slice(0, 40).forEach(function (x) { var c = document.createElement('span'); c.className = 'chip'; c.textContent = x; hist.appendChild(c); });
+  }
+  A.loadNames().then(function () {
+    var b = $('#board'); for (var n = 1; n <= 90; n++) b.appendChild(A.tile(n));
+    var conn = new A.Room(room, {
+      status: function (s) { $('#dot').className = 'dot ' + (s === 'on' ? 'on' : 'err'); $('#stxt').textContent = s === 'on' ? room : 'offline'; },
+      message: function (m) { if (state.apply(m)) render(); }
+    });
+    conn.connect(); render();
+  });
+})();
+</script>
+</body>
+</html>

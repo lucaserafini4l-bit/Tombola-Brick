@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tombola del Trece – Banco</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap" style="max-width:1200px">
+  <div class="top">
+    <div class="logo">Tombola del Trece<small>IL BANCO • ESTRAZIONE</small></div>
+    <div class="status"><span class="dot" id="dot"></span><span id="stxt">connessione…</span></div>
+  </div>
+
+  <div class="hostgrid">
+    <div class="panel">
+      <div class="hostlast">
+        <div id="lastTile" style="width:min(210px,42vw)"></div>
+        <div>
+          <div class="muted small" id="count">Nessun numero estratto</div>
+          <div class="big" id="lastNum" style="font-size:72px;font-weight:900;color:var(--gold);line-height:.95">–</div>
+          <div class="name" id="lastName" style="font-size:24px;font-weight:900"></div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn big grow" id="btnDraw">🎲 ESTRAI</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <label class="small"><input type="checkbox" id="chkAuto"> Estrazione automatica ogni</label>
+        <select id="selSec"><option>6</option><option selected>10</option><option>15</option><option>20</option></select><span class="small">sec</span>
+        <label class="small"><input type="checkbox" id="chkVoice" checked> 🔊 Leggi ad alta voce</label>
+      </div>
+      <div class="hist" id="hist"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Entra in gioco</h3>
+      <div class="qrbox" id="qr"></div>
+      <p class="small muted" style="text-align:center;word-break:break-all;margin:8px 0" id="joinUrl"></p>
+      <div class="row">
+        <label class="small grow">Stanza <input id="room" size="10" style="text-transform:uppercase"></label>
+        <button class="btn alt small" id="btnRoom">Cambia</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <a class="btn alt small" href="tabellone.html" id="lnkProj" target="_blank" style="text-decoration:none">📺 Apri tabellone (proiettore)</a>
+        <a class="btn alt small" href="schede.html" target="_blank" style="text-decoration:none">🖨️ Schede stampabili</a>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn alt small" id="btnReset">♻️ Nuova partita</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h3>Premi chiamati</h3>
+    <div id="claims"><span class="muted small">Nessuna chiamata finora.</span></div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h3>Tabellone</h3>
+    <div class="board ten" id="board"></div>
+  </div>
+</div>
+
+<script src="js/tombola.js"></script>
+<script src="js/qrcode.js"></script>
+<script src="js/common.js"></script>
+<script src="js/host.js"></script>
+</body>
+</html>
