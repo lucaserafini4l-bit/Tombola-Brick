@@ -60,9 +60,33 @@
   }
 
   /** Stato di gioco derivato dai messaggi della stanza. */
-  function GameState() { this.g = null; this.draws = []; this.claims = []; this.claimIds = {}; }
+  function GameState() { this.g = null; this.draws = []; this.claims = []; this.claimIds = {}; this.players = {}; }
+  /** Giocatori entrati nella stanza (restano anche dopo una "nuova partita"), dal piu' recente. */
+  GameState.prototype.playerList = function () {
+    var o = this.players;
+    return Object.keys(o).map(function (k) { return o[k]; }).sort(function (a, b) { return b.at - a.at; });
+  };
   GameState.prototype.apply = function (m) {
     if (!m || typeof m !== 'object') return false;
+    if (m.t === 'hello') {
+      // presenza: un solo messaggio all'ingresso (e al cambio nome/scheda), niente battiti continui
+      if (!m.pid || typeof m.pid !== 'string' || !Array.isArray(m.rows) || m.rows.length !== 3) return false;
+      var okRows = m.rows.every(function (r) { return Array.isArray(r) && r.length === 5 && r.every(function (n) { return n >= 1 && n <= 90; }); });
+      if (!okRows) return false;
+      var old = this.players[m.pid];
+      if (!old && Object.keys(this.players).length >= 300) return false;
+      var p = {
+        pid: m.pid.slice(0, 24),
+        name: String(m.name || 'Giocatore').slice(0, 20),
+        card: String(m.card || '').slice(0, 40),
+        rows: m.rows,
+        at: +m.at || Date.now(),
+        first: old ? old.first : (+m.at || Date.now())
+      };
+      if (old && old.name === p.name && old.card === p.card && old.at >= p.at) return false;
+      this.players[p.pid] = p;
+      return true;
+    }
     if (m.t === 'reset') {
       if (m.g !== this.g) { this.g = m.g; this.draws = []; this.claims = []; this.claimIds = {}; return true; }
       return false;

@@ -79,7 +79,28 @@
     d.slice().reverse().slice(0, 40).forEach(function (x) { var c = document.createElement('span'); c.className = 'chip'; c.textContent = x; hist.appendChild(c); });
     A.$all('#board .tile').forEach(function (t) { var on = set.has(+t.dataset.n); t.classList.toggle('drawn', on); t.classList.toggle('dim', !on && d.length > 0); });
     renderClaims(set);
+    renderPlayers(set);
     $('#btnDraw').disabled = d.length >= 90;
+  }
+
+  var LEVEL_BADGE = ['', '', 'ambo', 'terno', 'quaterna', 'cinquina', 'tombola'];
+  function renderPlayers(set) {
+    var list = state.playerList();
+    $('#plCount').textContent = list.length;
+    var box = $('#players');
+    if (!list.length) { box.innerHTML = '<span class="muted small">Nessuno è ancora entrato: fai scansionare il QR.</span>'; return; }
+    var rows = list.map(function (p) {
+      var ev = T.evaluate({ grid: p.rows }, set);
+      return { p: p, ev: ev };
+    }).sort(function (a, b) { return (b.ev.level - a.ev.level) || (b.ev.total - a.ev.total) || (a.p.first - b.p.first); });
+    box.innerHTML = rows.map(function (r) {
+      var t = new Date(r.p.first), hh = ('0' + t.getHours()).slice(-2) + ':' + ('0' + t.getMinutes()).slice(-2);
+      var badge = r.ev.level >= 2 ? '<span class="pz got">' + A.esc(T.PRIZE_LABEL[LEVEL_BADGE[r.ev.level]] || '') + '</span>' : '';
+      var pct = Math.round(r.ev.total / 15 * 100);
+      return '<div class="pl"><div class="plname"><b>' + A.esc(r.p.name) + '</b> ' + badge +
+        '<div class="muted small">' + A.esc(r.p.card) + ' • entrato alle ' + hh + '</div></div>' +
+        '<div class="plprog"><span class="small">' + r.ev.total + '/15</span><div class="bar"><i style="width:' + pct + '%"></i></div></div></div>';
+    }).join('');
   }
 
   function renderClaims(set) {

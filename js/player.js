@@ -128,6 +128,24 @@
     }
   });
 
+  // ---------- presenza (un solo messaggio all'ingresso, niente battiti) ----------
+  var pid = localStorage.getItem('tombola_pid');
+  if (!pid) { pid = T.randomSeed(); localStorage.setItem('tombola_pid', pid); }
+  var helloT = null, replayReady = false;
+  function myName() {
+    var n = (localStorage.getItem('tombola_nick') || '').trim();
+    return n || ('Giocatore ' + pid.slice(0, 3).toUpperCase());
+  }
+  function sendHello() {
+    if (!replayReady || !card) return;
+    var m = { t: 'hello', pid: pid, name: myName(), card: card.label, rows: T.cardRows(card), at: Date.now() };
+    var p = state.players[pid];
+    if (p && p.name === m.name && p.card === m.card) return;   // gia' registrato nello storico della stanza
+    state.apply(m);
+    conn.publish(m);
+  }
+  function scheduleHello() { clearTimeout(helloT); helloT = setTimeout(sendHello, 1200); }
+
   // ---------- UI ----------
   function setupTabs() {
     A.$all('.tab').forEach(function (b) {
@@ -143,14 +161,19 @@
     $('#nick').value = localStorage.getItem('tombola_nick') || '';
     $('#roomInfo').textContent = 'Stanza: ' + room + ' • Cambiando scheda perdi i segni fatti su quella attuale.';
     $('#btnMenu').addEventListener('click', function () { $('#menu').classList.add('on'); });
-    $('#btnClose').addEventListener('click', function () { localStorage.setItem('tombola_nick', $('#nick').value.trim()); $('#menu').classList.remove('on'); });
+    $('#btnClose').addEventListener('click', function () {
+      localStorage.setItem('tombola_nick', $('#nick').value.trim().slice(0, 20));
+      $('#menu').classList.remove('on'); scheduleHello();
+    });
     $('#btnNew').addEventListener('click', function () {
       if (!confirm('Vuoi una nuova scheda casuale? Quella attuale andrà persa.')) return;
-      var s = { seed: T.randomSeed() }; store('tombola_card_' + room, s); card = buildCard(s); renderCard(); $('#menu').classList.remove('on');
+      localStorage.setItem('tombola_nick', $('#nick').value.trim().slice(0, 20));
+      var s = { seed: T.randomSeed() }; store('tombola_card_' + room, s); card = buildCard(s); renderCard(); $('#menu').classList.remove('on'); scheduleHello();
     });
     sel.addEventListener('change', function () {
       if (!sel.value) return;
-      var s = { printed: +sel.value }; store('tombola_card_' + room, s); card = buildCard(s); renderCard(); $('#menu').classList.remove('on'); sel.value = '';
+      localStorage.setItem('tombola_nick', $('#nick').value.trim().slice(0, 20));
+      var s = { printed: +sel.value }; store('tombola_card_' + room, s); card = buildCard(s); renderCard(); $('#menu').classList.remove('on'); sel.value = ''; scheduleHello();
     });
   }
   function setupClaim() {
@@ -159,7 +182,7 @@
       var nick = (localStorage.getItem('tombola_nick') || '').trim();
       if (!nick) { nick = (prompt('Come ti chiami? (così il banco sa chi ha chiamato)') || '').trim() || 'Giocatore'; localStorage.setItem('tombola_nick', nick); $('#nick').value = nick; }
       var level = +b.dataset.level, prize = b.dataset.prize;
-      var msg = { t: 'claim', g: state.g, id: T.randomSeed(), prize: prize, name: nick, card: card.label, rows: T.cardRows(card), at: Date.now() };
+      var msg = { t: 'claim', g: state.g, id: T.randomSeed(), pid: pid, prize: prize, name: nick, card: card.label, rows: T.cardRows(card), at: Date.now() };
       store('tombola_claimed_' + room + '_' + state.g + '_' + cardKey, level);
       conn.publish(msg).then(function (ok) { A.toast(ok ? '📣 Hai chiamato ' + T.PRIZE_LABEL[prize] + '! Il banco controlla…' : 'Rete assente: richiamo appena torna online', 3500); });
       refresh();
@@ -176,6 +199,11 @@
     card = buildCard(pickCard()); renderCard();
     conn.connect();
     // dopo il replay iniziale i nuovi numeri generano notifiche
-    setTimeout(function () { joinedLive = true; lastShown = state.draws.length; }, 2500);
+    setTimeout(function () {
+      joinedLive = true; lastShown = state.draws.length;
+      replayReady = true; sendHello();
+      // primo accesso senza nome: chiedilo subito (serve al banco per la lista giocatori)
+      if (!(localStorage.getItem('tombola_nick') || '').trim()) { $('#menu').classList.add('on'); setTimeout(function () { $('#nick').focus(); }, 100); }
+    }, 2500);
   }).catch(function (e) { document.body.insertAdjacentHTML('afterbegin', '<p style="padding:20px">Errore di caricamento: ' + A.esc(e.message) + '</p>'); });
 })();

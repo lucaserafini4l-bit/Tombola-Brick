@@ -20,6 +20,7 @@
       <div style="font-size:64px;font-weight:900;color:var(--gold);line-height:1" id="lastNum">–</div>
       <div style="font-size:24px;font-weight:900" id="lastName"></div>
     </div>
+    <div class="panel"><h3>👥 Giocatori <span id="plCount" class="plcount">0</span></h3><div class="plchips" id="players"></div></div>
     <div class="panel grow" style="overflow:hidden"><h3>Ultimi usciti</h3><div class="hist" id="hist" style="flex-wrap:wrap;overflow:hidden"></div></div>
     <div class="muted small noprint">Suggerimento: apri il banco su <a href="host.html" id="lnkHost">host.html</a> e proietta questa pagina a schermo intero (F11).</div>
   </div>
@@ -40,6 +41,9 @@
     A.$all('#board .tile').forEach(function (t) { var on = set.has(+t.dataset.n); t.classList.toggle('drawn', on); t.classList.toggle('dim', !on && d.length > 0); });
     var hist = $('#hist'); hist.innerHTML = '';
     d.slice().reverse().slice(0, 40).forEach(function (x) { var c = document.createElement('span'); c.className = 'chip'; c.textContent = x; hist.appendChild(c); });
+    var pl = state.playerList(); $('#plCount').textContent = pl.length;
+    var pb = $('#players'); pb.innerHTML = '';
+    pl.slice(0, 40).forEach(function (p) { var c = document.createElement('span'); c.className = 'chip'; c.textContent = p.name; pb.appendChild(c); });
   }
   A.loadNames().then(function () {
     var b = $('#board'); for (var n = 1; n <= 90; n++) b.appendChild(A.tile(n));
